@@ -24,5 +24,5 @@ on:
 jobs:
   pr-validation-conventional-commits:
     name: Validate PR for conventional commits
-    uses: lifebit-ai/gha-kaniko/.github/workflows/pr-validation-conventional-commits.yaml@v1.0.0
+    uses: lifebit-ai/gha-kaniko/.github/workflows/pr-validation-conventional-commits.yaml@e64b3283745e5f39f79b5dd28d24ca5f5eb08e68 # v4.6.3
     secrets: inherit
