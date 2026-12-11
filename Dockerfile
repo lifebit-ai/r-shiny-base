@@ -18,7 +18,7 @@ ARG BIOC_VERSION=3.22
 # ============================================
 # This stage contains everything that's common to all R versions
 # By sharing this, we avoid duplicating system dependencies
-FROM ubuntu:24.04 AS base
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS base
 
 LABEL maintainer="Lifebit AI"
 LABEL description="RShiny app"
